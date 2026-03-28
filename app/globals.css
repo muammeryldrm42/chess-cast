@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top, rgba(52,209,255,0.08), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(109,93,246,0.10), transparent 28%),
+    #050814;
+}
+
+body {
+  @apply text-white antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  @apply no-underline;
+}
+
+/* Smooth scrollbar for move list */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+}
+
+/* Touch targets */
+@media (pointer: coarse) {
+  button {
+    min-height: 44px;
+  }
+}
